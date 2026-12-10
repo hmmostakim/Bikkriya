@@ -482,4 +482,4 @@
     h += '</div><button class="btn" id="qz-start">শুরু করো</button><div id="qz-msg" class="h-sub" style="margin-top:10px;text-align:center"></div>';
     $('quiz-body').innerHTML = h;
     const mark = () => {
-      $('qz-src').querySelectorAll('.opt').forEach((b) => b.classList.toggle('on', b.dataset.v === String(qu
+      $('qz-src').querySelectorAll('.opt').forEach((b) => b.classList.toggle('on', b.dataset.v === String(qu)
